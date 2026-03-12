@@ -1,0 +1,61 @@
+/* Global custom styles */
+:root {
+    --brand-lilac: #6D3F5B;
+    --brand-lilac-hover: #8E5C7A;
+    --brand-lilac-light: #F4EEF1;
+    --bs-primary: #6D3F5B;
+    --bs-primary-rgb: 109, 63, 91;
+}
+
+body {
+    background: #fdfbfd;
+    font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+    color: #333;
+    padding-bottom: 70px; /* Space for fixed footer */
+}
+
+/* Bubbly UI Elements */
+.card {
+    border: none;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(109, 63, 91, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.form-control, .form-select {
+    border-radius: 12px;
+    border: 2px solid #eee;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--brand-lilac);
+    box-shadow: 0 0 0 0.25rem rgba(109, 63, 91, 0.15);
+}
+
+.btn-primary {
+    background-color: var(--brand-lilac);
+    border: none;
+    border-radius: 50px;
+    padding: 10px 25px;
+    font-weight: 600;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-primary:hover {
+    background-color: var(--brand-lilac-hover);
+    transform: scale(1.05);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--brand-lilac);
+    border-radius: 10px;
+}
